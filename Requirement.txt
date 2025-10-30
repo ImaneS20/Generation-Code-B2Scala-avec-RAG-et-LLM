@@ -1,0 +1,16 @@
+fastapi==0.95.1
+uvicorn==0.22.0
+sentence-transformers==2.2.0
+faiss-cpu==1.7.2
+chroma-db==0.3.1
+pdfplumber==0.7.4
+python-docx==0.8.11
+requests==2.28.1
+beautifulsoup4==4.12.0
+langchain==0.0.214
+pydantic==1.10.7
+pyngrok==5.1.0
+numpy==1.24.3
+scikit-learn==1.2.2
+torch==1.12.1
+transformers==4.28.1
